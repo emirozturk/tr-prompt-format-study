@@ -4,6 +4,14 @@ title: "tr-prompt-format-study: Code and results for 'Effect of Language-Specifi
 type: software
 version: 1.0.0
 license: MIT
+doi: 10.5281/zenodo.24634954
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24634954
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: 10.5281/zenodo.24634955
+    description: "Version 1.0.0"
 repository-code: "https://github.com/emirozturk/tr-prompt-format-study"
 authors:
   - family-names: "Öztürk"

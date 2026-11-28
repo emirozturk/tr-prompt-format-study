@@ -1,5 +1,7 @@
 # tr-prompt-format-study
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24634954.svg)](https://doi.org/10.5281/zenodo.24634954)
+
 Code, result files and analysis scripts for the paper
 
 > E. Öztürk and E. Nurtekin, "Effect of Language-Specific Prompt Formats on Turkish Instruction Fine-Tuning with Small Base Models" (submitted to *Discover Computing*).
@@ -79,4 +81,4 @@ The code is released under the MIT licence. The datasets and models keep their o
 
 ## Citation
 
-See `CITATION.cff`. The archived version of this repository has a Zenodo DOI, which will be added here.
+The repository is archived on Zenodo. Version 1.0.0, which contains the code and results reported in the paper, is available at https://doi.org/10.5281/zenodo.24634955. The DOI https://doi.org/10.5281/zenodo.24634954 always resolves to the latest version. See also `CITATION.cff`.

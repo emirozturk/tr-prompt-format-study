@@ -1,0 +1,7 @@
+{
+  "f1": 0.8270621299743652,
+  "n_pairs": 10000,
+  "model": "xlm-roberta-large",
+  "layer": 17,
+  "source": "Novus + Yudum eğitim cevapları, rastgele ilgisiz çiftler (seed 42)"
+}

@@ -1,0 +1,11 @@
+{
+  "correctness": 2.165,
+  "relevance": 2.565,
+  "fluency": 3.495,
+  "faithfulness": 1.87,
+  "mean": 2.524,
+  "n": 200,
+  "n_attempted": 200,
+  "judge_model": "mlx-community/gpt-oss-20b-MXFP4-Q8",
+  "judge_reasoning": "low"
+}

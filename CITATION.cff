@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or the result files, please cite them as below."
+title: "tr-prompt-format-study: Code and results for 'Effect of Language-Specific Prompt Formats on Turkish Instruction Fine-Tuning with Small Base Models'"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/emirozturk/tr-prompt-format-study"
+authors:
+  - family-names: "Öztürk"
+    given-names: "Emir"
+    affiliation: "Department of Computer Engineering, Trakya University, Edirne, Türkiye"
+  - family-names: "Nurtekin"
+    given-names: "Eray"
+    affiliation: "Kurulum Cognitive Services, Istanbul, Türkiye"
+keywords:
+  - prompt format
+  - chat template
+  - instruction fine-tuning
+  - Turkish
+  - LoRA

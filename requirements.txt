@@ -1,0 +1,11 @@
+torch
+transformers>=4.51
+peft>=0.15
+accelerate
+datasets
+sacrebleu
+rouge-score
+nltk
+bert-score
+pandas
+numpy

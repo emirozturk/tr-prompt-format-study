@@ -1,0 +1,16 @@
+# Çalıştığı doğrulanan sürümler (Python 3.14.6). Kurulum: pip install -r requirements-lock.txt
+accelerate==1.14.0
+bert-score==0.3.13
+datasets==4.8.5
+dill==0.4.1
+huggingface_hub==1.24.0
+nltk==3.10.0
+numpy==2.4.4
+pandas==3.0.3
+peft==0.19.1
+rouge_score==0.1.2
+sacrebleu==2.6.0
+safetensors==0.8.0
+tokenizers==0.22.2
+torch==2.10.0+cu130
+transformers==5.5.0

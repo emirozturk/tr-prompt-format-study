@@ -1,0 +1,14 @@
+{
+  "bleu": 4.552,
+  "chrf": 29.0,
+  "rouge1": 20.73,
+  "rouge2": 5.29,
+  "rougeL": 16.97,
+  "meteor": 11.19,
+  "bertscore_f1": 87.97,
+  "distinct2": 80.47,
+  "gen_words": 32.9,
+  "empty_rate": 0.0,
+  "n": 1000,
+  "ppl_answer": 5.218
+}

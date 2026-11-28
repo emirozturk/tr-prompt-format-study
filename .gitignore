@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+# model weights are not part of the repository (about 48 GB)
+results/*/adapter/
+results/*/checkpoint-*/
+# Hugging Face dataset cache is rebuilt automatically
+data_cache/*
+!data_cache/bertscore_baseline_tr_xlm-roberta-large_L17.json
